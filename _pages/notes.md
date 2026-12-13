@@ -8,19 +8,14 @@ Here are some of my notes.
 
 ### Research Review
 - [Quantum Foundation](/files/QF.pdf)
-
-  
-- [Quantum Information](/files/QIT.pdf) (Advanced QIT)
-
-
-- [Quantum Cryptography](/files/QC.pdf) (Device-Independent-QKD)
-
+- [Quantum Information](/files/QI.pdf) 
+- [Quantum Cryptography](/files/QC.pdf) 
 
 
 ### Fun Physics
 - [General Relativity](/files/GR.pdf)
-- [Quantum Field Theory](/files/QFT.pdf) not done
-- [Algebraic Quantum Field Theory](/files/AQFT.pdf) not done
+- [Quantum Field Theory](/files/QFT.pdf) 
+- [Algebraic Quantum Field Theory](/files/AQFT.pdf) 
 
 ### Math(Based on the Lectures at TUM)
 - [Multilinear Algebra](/files/MA.pdf)
