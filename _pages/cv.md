@@ -13,8 +13,8 @@ Education
 ======
 
 * Visiting in Prof.Otfried Gühne's group, Siegen University, 2026.9-now
-* MSc. in Quantum Science and Technology, TUM&LMU, 2025.10-now
-* BSc. in Physics, Hainan University, 2021.9-2025.6
+* MSc. Quantum Science and Technology, TUM&LMU, 2025.10-now
+* BSc. Physics, Hainan University, 2021.9-2025.6
 
 Working
 ======
